@@ -135,17 +135,6 @@ Actions: God Mode · Noclip · UFO Mode · Give All Weapons · Give Ammo · Max 
 - **Menu Controls:** move the controls bar (5 positions) or turn it off
 - Fast Restart · Map Launcher · Quit To Main Menu
 
-## How the menu works inside
-
-The whole menu is plain console commands stored in dvars. There's no script or game file mod.
-
-- **`activeaction`** runs when the save loads. It turns on cheats and developer mode, sets up the console text the menu is drawn with, binds **Back** to open the menu, and opens the Map Launcher.
-- **Pages:** every page is one dvar. Opening a page redraws the text lines and sets four "slots" for the current option: `U` (up), `D` (down), `E` (select) and `B` (back). The D-pad and X/B buttons always run `vstr U`, `vstr D`, `vstr E` and `vstr B`, so moving through the menu just changes what those slots point to.
-- **Text:** menu lines are drawn as `vstr` messages, using colour codes (`^1` red, `^7` white …) to highlight the selected option. Words are joined with dots because the text can't contain spaces.
-- **Box and tint:** the background box is the sun sprite, swapped for a different image and stretched across the screen. The colour tint uses the film tweak dvars. Closing the menu puts the sun and binds back to normal.
-- **Bottom bar:** the controls bar is the ga
-me's version text (`cg_drawVersion`) with button icons in it.
-
 ## Size
 
 The menu is about **509 dvars**. That's close to the safe limit of about 550 dvars / 80 chunks. Bigger saves crash while loading.
