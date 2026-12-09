@@ -57,6 +57,8 @@ It will be released here once it's ready.
 
 **[Download the CFG Revolution v1 save](https://www.nexusmods.com/callofdutyworldatwar/mods/140)**
 
+**[Download the CFG Revolution v2 save](https://www.nexusmods.com/callofdutyworldatwar/mods/146)**
+
 ## Getting into the menu
 
 1. Load the save on your console.
